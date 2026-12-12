@@ -1,0 +1,23 @@
+*{box-sizing:border-box}
+body{margin:0;font-family:system-ui,Arial,sans-serif;background:#f4f1f8;color:#222}
+header{background:#6a1b9a;color:#fff;padding:20px;text-align:center}
+header h1{margin:0 0 4px;font-size:1.6rem}header p{margin:0}
+main{max-width:760px;margin:16px auto;padding:0 12px}
+.card{background:#fff;border-radius:10px;padding:16px;margin-bottom:16px;box-shadow:0 1px 4px rgba(0,0,0,.12)}
+form{display:grid;gap:10px}
+label{display:grid;gap:4px;font-weight:600;font-size:.9rem}
+label.chk{display:flex;align-items:center;gap:8px;font-weight:500}
+select,input[type=number]{padding:8px;border:1px solid #bbb;border-radius:6px;font-size:1rem}
+button{padding:10px 14px;border:0;border-radius:6px;background:#6a1b9a;color:#fff;font-size:1rem;cursor:pointer}
+button.secondary{background:#455a64}
+.row{display:flex;gap:8px;flex-wrap:wrap}
+.muted{color:#666;font-size:.85rem;margin:0}
+.hidden{display:none}
+.badge{display:inline-block;padding:8px 16px;border-radius:20px;color:#fff;font-weight:700;font-size:1.2rem}
+.Safe{background:#2e7d32}.Moderate{background:#ef6c00}.Unsafe{background:#c62828}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+h3{margin:12px 0 4px}
+.emg{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:8px}
+.emg li{background:#fce4ec;padding:10px;border-radius:6px}
+.emg a{color:#c2185b;font-weight:700;font-size:1.2rem;text-decoration:none}
+footer{text-align:center;color:#666;font-size:.8rem;padding:16px}

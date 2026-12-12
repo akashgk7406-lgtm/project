@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Women Safety Prediction System</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><h1>Women Safety Prediction System</h1>
+<p>Check how safe a place is by time of day, weather and surroundings.</p></header>
+<main>
+<section class="card">
+<h2>Check a place</h2>
+<form id="form">
+<label>Place type
+<select id="place">
+<option value="university">University / College</option>
+<option value="public_area" selected>Public area</option>
+<option value="market">Market / Street</option>
+<option value="park">Park</option>
+<option value="transit">Bus / Railway station</option>
+<option value="mall">Mall / Shopping centre</option>
+<option value="hospital">Hospital</option>
+<option value="residential">Residential area</option>
+<option value="workplace">Workplace / Office park</option>
+<option value="isolated_road">Isolated road</option>
+</select></label>
+<label>Time (hour, 0-23)
+<input id="hour" type="number" min="0" max="23" value="12" required></label>
+<label>Weather
+<select id="weather">
+<option value="clear">Clear</option><option value="cloudy">Cloudy</option>
+<option value="rain">Rain</option><option value="heavy_rain">Heavy rain</option>
+<option value="thunderstorm">Thunderstorm</option><option value="fog">Fog</option>
+<option value="winter">Winter / Cold</option><option value="heatwave">Heatwave</option>
+<option value="disaster">Disaster (flood/cyclone/quake)</option>
+</select></label>
+<label>Crowd
+<select id="crowd"><option value="low">Low</option>
+<option value="moderate" selected>Moderate</option><option value="high">High</option></select></label>
+<label>Lighting
+<select id="lighting"><option value="poor">Poor</option>
+<option value="average" selected>Average</option><option value="good">Good</option></select></label>
+<label class="chk"><input type="checkbox" id="cctv"> CCTV present</label>
+<label class="chk"><input type="checkbox" id="patrol"> Police / security patrol</label>
+<div class="row">
+<button type="button" id="locBtn" class="secondary">Use my location &amp; live weather</button>
+<button type="submit">Predict safety</button>
+</div>
+<p id="status" class="muted"></p>
+</form>
+</section>
+
+<section id="result" class="card hidden" aria-live="polite">
+<h2>Result</h2>
+<div id="badge" class="badge"></div>
+<p id="hint"></p>
+<div class="two"><div><h3>Day</h3><p id="day"></p></div><div><h3>Night</h3><p id="night"></p></div></div>
+<h3>Why</h3><ul id="reasons"></ul>
+<h3>Safety tips</h3><ul id="tips"></ul>
+<div id="alt" class="hidden">
+<h3>Safer alternatives nearby</h3>
+<p class="muted">Nearest police stations, hospitals and pharmacies (open 24h options vary).</p>
+<ul id="places"></ul>
+</div>
+</section>
+
+<section class="card">
+<h2>Emergency contacts</h2>
+<ul id="emergency" class="emg"></ul>
+</section>
+</main>
+<footer>This tool gives estimates only. In danger, call 100 / 112 immediately.</footer>
+<script src="app.js"></script>
+</body>
+</html>
