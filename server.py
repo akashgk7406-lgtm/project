@@ -24,6 +24,9 @@ EMERGENCY = [
     {"name": "Women Helpline (Domestic Abuse)", "number": "181"},
     {"name": "Ambulance", "number": "108"},
     {"name": "Cyber Crime", "number": "1930"},
+    {"name": "Akash g k", "number": "9008644916"},
+    {"name": "Appajji", "number": "9980446695"},
+    {"name": "Ajji", "number": "8548820272"},
 ]
 
 
